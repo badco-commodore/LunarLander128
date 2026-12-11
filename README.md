@@ -1,6 +1,9 @@
 A Lunar Lander clone for the Commodore 128 (80-column VDC)
+
 Ported by Sean Peck.
+
 Beer Money Donations Happily Accepted.  Venmo: @speckpgh
+
 ------------------------------------------------------------------
 
 THIS IS AN 80 COLUMN GAME ONLY!  If you are in 40 column mode,
@@ -25,7 +28,7 @@ or
 LOAD "LUNARLANDER128",8
 RUN
 
-Based on the 1981 Atari arcade game Lunar Lander
+Based on the 1979 Atari arcade game Lunar Lander
 This is an unofficial fan project, not made or endorsed by Atari.
 Beer Money Donations Happily Accepted.  Venmo: @speckpgh
 
